@@ -1,4 +1,4 @@
-package com.kalkisenadev
+package com.kalkisenadrive
 
 import android.app.Application
 import com.facebook.react.PackageList
